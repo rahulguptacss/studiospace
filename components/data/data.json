@@ -1,0 +1,239 @@
+{
+  "common": {
+    "Header": {
+      "logo": "/logo/logo.webp",
+      "logo_text": "StudioSpace",
+      "welcome": "Welcome To StudioSpace",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "email": "info@xyz.com",
+      "email_href": "mailto:info@xyz.com",
+      "socials": [
+        { "name": "Facebook", "href": "https://facebook.com" },
+        { "name": "Twitter", "href": "https://x.com" },
+        { "name": "LinkedIn", "href": "https://linkedin.com" },
+        { "name": "Instagram", "href": "https://instagram.com" },
+        { "name": "YouTube", "href": "https://youtube.com" }
+      ],
+      "links": [
+        { "name": "Home", "href": "#home" },
+        { "name": "About Us", "href": "#about" },
+        { "name": "Services", "href": "#services" },
+        { "name": "Portfolio", "href": "#projects" },
+        { "name": "From Directors Desk", "href": "#director" },
+        { "name": "Contact Us", "href": "#contact" }
+      ],
+      "button_text": "Get a Quote",
+      "button_href": "#contact",
+      "menu_open": "Open menu",
+      "menu_close": "Close menu"
+    },
+    "Footer": {
+      "logo": "/logo/logo.webp",
+      "logo_text": "StudioSpace",
+      "socials": [
+        { "name": "Facebook", "href": "https://facebook.com" },
+        { "name": "Twitter", "href": "https://x.com" },
+        { "name": "Instagram", "href": "https://instagram.com" },
+        { "name": "YouTube", "href": "https://youtube.com" }
+      ],
+      "links_title": "QUICK LINKS",
+      "links": [
+        { "name": "Home", "href": "#home" },
+        { "name": "About Us", "href": "#about" },
+        { "name": "Services", "href": "#services" },
+        { "name": "Portfolio", "href": "#projects" },
+        { "name": "From Directors Desk", "href": "#director" },
+        { "name": "Contact Us", "href": "#contact" }
+      ],
+      "contact_title": "CONTACT US",
+      "contact_href": "#contact",
+      "contacts": [
+        { "icon": "pin", "title": "Registered Office", "lines": ["123 Education Lane, New York, NY 10001"] },
+        { "icon": "pin", "title": "Corporate Office", "lines": ["123 Education Lane, New York, NY 10001"] },
+        { "icon": "phone", "title": "Phone Number", "lines": ["+100000000000"], "href": "tel:+100000000000" },
+        { "icon": "mail", "title": "Email Address", "lines": ["info@xyz.com"], "href": "mailto:info@xyz.com" }
+      ],
+      "copyright": "Copyright © 2026. All rights reserved. Powered by",
+      "powered_by": { "name": "Lestow", "href": "https://lestow.com/" }
+    },
+    "BackToTop": { "aria_label": "Back to top" }
+  },
+  "categories": {
+    "Showroom": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "title": "Home",
+              "pageName": "Home",
+              "metadata": {
+                "title": "StudioSpace | Complete Showroom Construction Solutions",
+                "description": "StudioSpace designs and builds retail showrooms, brand environments, and in-store experiences across India."
+              },
+              "components": [
+                { "key": "HeroSection", "component": "Hero" },
+                { "key": "AboutSection", "component": "About" },
+                { "key": "ShowcaseSection", "component": "Showcase" },
+                { "key": "ServicesSection", "component": "Services" },
+                { "key": "DirectorSection", "component": "Director" },
+                { "key": "CaseStudiesSection", "component": "CaseStudies" },
+                { "key": "TestimonialsSection", "component": "Testimonials" },
+                { "key": "ContactSection", "component": "Contact" }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "home",
+              "eyebrow": "FROM EMPTY SPACE TO PREMIUM SHOWROOM",
+              "title": "Complete Showroom",
+              "title_accent": "Construction Solutions",
+              "description": "Planning to launch a Vivo, KTM, Coca-Cola, or any branded showroom? We handle everything from D&S to 100% — including design, civil work, interiors, electrical, branding, and final setup — delivering a fully ready workspace and showroom solution.",
+              "button_text": "Get Started",
+              "button_href": "#contact",
+              "image": "/img/banner.webp",
+              "image_alt": "Premium motorcycle showroom"
+            },
+            "about": {
+              "id": "about",
+              "eyebrow": "ABOUT COMPANY",
+              "title": "Complete Showroom",
+              "title_line": "Construction With",
+              "title_rest": "Expertise",
+              "title_accent": "You Can Trust",
+              "paragraphs": [
+                "We are a specialized showroom construction and interior solutions company committed to creating world-class spaces for automotive and two-wheeler brands.",
+                "From planning and design to civil work, interiors, electrical, branding, and final setup, we deliver end-to-end solutions that are modern, functional, brand-aligned, and ready to operate."
+              ],
+              "button_text": "Learn About Us",
+              "button_href": "#services",
+              "image_small": "/img/ab1.webp",
+              "image_small_alt": "Showroom apparel wall",
+              "image_large": "/img/ab2.webp",
+              "image_large_alt": "Motorcycle showroom floor"
+            },
+            "showcase": {
+              "id": "showcase",
+              "eyebrow": "TRUSTED BY LEADING BRANDS",
+              "title": "Building India's Most",
+              "title_line": "Iconic",
+              "title_accent": "Space",
+              "description": "We partner with global and Indian brands to build high-performance retail and showroom environments.",
+              "button_text": "View More",
+              "button_href": "#projects",
+              "prev_label": "Previous brands",
+              "next_label": "Next brands",
+              "image": "/img/ab2.webp",
+              "image_alt": "Motorcycle showroom",
+              "brands": [
+                { "name": "realme", "image": "/img/brand/Realme.webp" },
+                { "name": "oppo", "image": "/img/brand/oppo.webp" },
+                { "name": "SAMSUNG", "image": "/img/brand/samsung.webp" },
+                { "name": "vivo", "image": "/img/brand/vivo.webp" },
+                { "name": "honor", "image": "/img/brand/honor.webp" }
+              ],
+              "stats": [
+                { "image": "/img/st1.webp", "value": "550K+", "label": "Retail Spaces Created" },
+                { "image": "/img/st2.webp", "value": "1000K+", "label": "Signages Installed" },
+                { "image": "/img/st3.webp", "value": "100+", "label": "Brands Onboarded" }
+              ]
+            },
+            "services": {
+              "id": "services",
+              "eyebrow": "OUR SERVICES",
+              "title": "Design Solutions Made for",
+              "title_accent": "Living",
+              "description": "We craft refined interior spaces with thoughtful planning and detail, combining style and comfort to create functional environments that reflect your personality and elevate everyday living with timeless appeal.",
+              "prev_label": "Previous",
+              "next_label": "Next",
+              "items": [
+                { "title": "Store Buildout", "image": "/img/s1.webp", "icon": "store" },
+                { "title": "Signage & Outdoor Visibility", "image": "/img/s2.webp", "icon": "monitor" },
+                { "title": "In-Shop Branding", "image": "/img/s3.webp", "icon": "megaphone" },
+                { "title": "POP & Product Display Units", "image": "/img/s4.webp", "icon": "box" },
+                { "title": "Digital Display", "image": "/img/s5.webp", "icon": "play" }
+              ]
+            },
+            "director": {
+              "id": "director",
+              "eyebrow": "FROM",
+              "title": "Director's",
+              "title_accent": "Desk",
+              "quote": "At StudioSpace, our focus has always been on creating impactful retail and brand experiences that connect businesses with their customers. With a strong in-house team, modern infrastructure, and a passion for innovation, we continue to deliver end-to-end solutions that drive brand growth across India.",
+              "name": "Mr. Rajiv Sharma",
+              "role": "Director, StudioSpace",
+              "image": "/img/director.webp",
+              "image_alt": "Director office"
+            },
+            "cases": {
+              "id": "projects",
+              "eyebrow": "OUR SHOWCASE",
+              "title": "Case",
+              "title_accent": "Studies",
+              "prev_label": "Previous",
+              "next_label": "Next",
+              "items": [
+                { "image": "/img/ab1.webp", "alt": "Retail wall display" },
+                { "image": "/img/ab2.webp", "alt": "Motorcycle showroom" },
+                { "image": "/img/c1.webp", "alt": "Showroom floor" },
+                { "image": "/img/contact.webp", "alt": "Experience center" }
+              ]
+            },
+            "testimonials": {
+              "id": "testimonials",
+              "eyebrow": "CLIENT",
+              "title": "Testimoni",
+              "title_accent": "als",
+              "image": "/img/testimonail.webp",
+              "image_alt": "Retail showroom interior",
+              "items": [
+                {
+                  "quote": "Working with StudioSpace has been a game-changer for our retail showroom. Their attention to detail, quality, and timely execution is exceptional.",
+                  "name": "Rajiv Mehta",
+                  "role": "Retail Partner",
+                  "image": "/img/r1.webp"
+                },
+                {
+                  "quote": "The team at StudioSpace truly understands brand experience. From concept to execution, everything was seamless, professional, and impactful.",
+                  "name": "Ananya Sharma",
+                  "role": "Brand Manager",
+                  "image": "/img/r2.webp"
+                },
+                {
+                  "quote": "Our new store opened on time and matched the brand guidelines. The site team kept every step clear and easy.",
+                  "name": "Aarav Kapoor",
+                  "role": "Store Head",
+                  "image": "/img/r3.webp"
+                },
+                {
+                  "quote": "StudioSpace handled design through final setup without delays. The showroom feels premium and ready for customers.",
+                  "name": "Neha Kapoor",
+                  "role": "Project Lead",
+                  "image": "/img/r4.webp"
+                }
+              ]
+            },
+            "contact": {
+              "id": "contact",
+              "eyebrow": "GET IN TOUCH",
+              "title": "Have An Upcoming Projects?",
+              "title_accent": "Let's Talk to Now!",
+              "name_placeholder": "Your Name",
+              "email_placeholder": "Email Address",
+              "phone_placeholder": "Phone Number",
+              "service_placeholder": "Select Service",
+              "services": ["Retail Showroom", "Brand Visibility", "In-store Branding", "Digital Signage"],
+              "message_placeholder": "Your Message",
+              "submit_button": "Send Message",
+              "success_title": "Message sent",
+              "success_message": "Thanks. Our team will get back to you shortly.",
+              "image": "/img/contact.webp",
+              "image_alt": "Showroom interior"
+            }
+          }
+        }
+      }
+    }
+  }
+}
